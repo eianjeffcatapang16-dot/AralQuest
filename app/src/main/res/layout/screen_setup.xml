@@ -1,0 +1,243 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bubble_background">
+    <LinearLayout
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#163F2B"
+        android:paddingHorizontal="12dp">
+        <TextView
+            android:id="@+id/back"
+            android:layout_width="44dp"
+            android:layout_height="match_parent"
+            android:text="‹"
+            android:textColor="#FFFFFF"
+            android:textSize="34sp"
+            android:gravity="center"
+            android:contentDescription="Go back"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="AralQuest"
+            android:textColor="#FFFFFF"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <Space
+            android:layout_width="44dp"
+            android:layout_height="1dp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:clipToPadding="false">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/panel"
+                android:padding="14dp">
+                <ImageView
+                    android:id="@+id/setup_art"
+                    android:layout_width="58dp"
+                    android:layout_height="58dp"
+                    android:src="@drawable/ill_target"
+                    android:contentDescription="@null"
+                    android:scaleType="fitCenter"
+                    android:layout_gravity="center" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingStart="13dp">
+                    <TextView
+                        android:id="@+id/selected_category"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="General Knowledge"
+                        android:textColor="#183B29"
+                        android:textSize="19sp"
+                        android:textStyle="bold"
+                        android:gravity="start"
+                        android:layout_marginTop="0dp" />
+
+                    <TextView
+                        android:id="@+id/setup_hint"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Choose a difficulty level for your quiz."
+                        android:textColor="#4C6252"
+                        android:textSize="13sp"
+                        android:gravity="start"
+                        android:layout_marginTop="8dp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/difficulty_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Difficulty"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#183B29"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="6dp" />
+
+            <LinearLayout
+                android:id="@+id/difficulty_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="14dp" />
+
+            <TextView
+                android:id="@+id/type_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Question Type"
+                android:textColor="#183B29"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp" />
+
+            <LinearLayout
+                android:id="@+id/type_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <TextView
+                android:id="@+id/amount_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Number of Questions"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#183B29"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="6dp" />
+
+            <LinearLayout
+                android:id="@+id/amount_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <TextView
+                android:id="@+id/timer_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Timer Settings"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#183B29"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="6dp" />
+
+            <TextView
+                android:id="@+id/timer_hint"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="30 seconds per question, or play at your own pace."
+                android:textSize="13sp"
+                android:textColor="#4C6252"
+                android:layout_marginBottom="4dp" />
+
+            <LinearLayout
+                android:id="@+id/timer_options"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <LinearLayout
+                android:id="@+id/settings_card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/panel"
+                android:padding="14dp"
+                android:layout_marginTop="10dp">
+                <TextView
+                    android:id="@+id/settings_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="◷  Quiz Settings"
+                    android:textColor="#183B29"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="10dp" />
+
+                <TextView
+                    android:id="@+id/settings_summary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="10 questions • 30 seconds per question"
+                    android:textColor="#4C6252"
+                    android:textSize="14sp"
+                    android:layout_marginTop="4dp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/loading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textColor="#4C6252"
+                android:textSize="14sp"
+                android:gravity="center"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="18dp"
+        android:paddingBottom="14dp"
+        android:paddingTop="4dp"
+        android:background="#EDF8E9">
+        <TextView
+            android:id="@+id/start_quiz"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start Quiz"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:minHeight="52dp"
+            android:padding="14dp"
+            android:gravity="center"
+            android:background="@drawable/primary"
+            android:layout_marginTop="10dp"
+            android:clickable="true"
+            android:focusable="true" />
+    </LinearLayout>
+</LinearLayout>

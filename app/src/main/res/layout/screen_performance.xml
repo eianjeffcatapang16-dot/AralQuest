@@ -1,0 +1,301 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bubble_background">
+    <LinearLayout
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#163F2B"
+        android:paddingHorizontal="12dp">
+        <TextView
+            android:id="@+id/back"
+            android:layout_width="44dp"
+            android:layout_height="match_parent"
+            android:text="‹"
+            android:textColor="#FFFFFF"
+            android:textSize="34sp"
+            android:gravity="center"
+            android:contentDescription="Go back"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="AralQuest"
+            android:textColor="#FFFFFF"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <Space
+            android:layout_width="44dp"
+            android:layout_height="1dp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:clipToPadding="false">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp">
+            <TextView
+                android:id="@+id/performance_heading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Overall Performance"
+                android:textColor="#183B29"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="12dp" />
+
+            <LinearLayout
+                android:id="@+id/overall"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:minHeight="108dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/card"
+                    android:padding="8dp">
+                    <TextView
+                        android:id="@+id/average"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="—"
+                        android:textSize="25sp"
+                        android:textColor="#183B29"
+                        android:textStyle="bold"
+                        android:maxLines="1"
+                        android:autoSizeTextType="uniform"
+                        android:autoSizeMinTextSize="14sp"
+                        android:autoSizeMaxTextSize="25sp"
+                        android:autoSizeStepGranularity="1sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:gravity="center"
+                        android:text="Average&#10;Score"
+                        android:textSize="12sp"
+                        android:textColor="#4C6252" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:minHeight="108dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/card"
+                    android:padding="8dp"
+                    android:layout_marginStart="8dp">
+                    <TextView
+                        android:id="@+id/quizzes_taken"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="0"
+                        android:textSize="25sp"
+                        android:textColor="#183B29"
+                        android:textStyle="bold"
+                        android:maxLines="1"
+                        android:autoSizeTextType="uniform"
+                        android:autoSizeMinTextSize="14sp"
+                        android:autoSizeMaxTextSize="25sp"
+                        android:autoSizeStepGranularity="1sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:gravity="center"
+                        android:text="Quizzes&#10;Taken"
+                        android:textSize="12sp"
+                        android:textColor="#4C6252" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:minHeight="108dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/card"
+                    android:padding="8dp"
+                    android:layout_marginStart="8dp">
+                    <TextView
+                        android:id="@+id/total_correct"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="0"
+                        android:textSize="25sp"
+                        android:textColor="#183B29"
+                        android:textStyle="bold"
+                        android:maxLines="1"
+                        android:autoSizeTextType="uniform"
+                        android:autoSizeMinTextSize="14sp"
+                        android:autoSizeMaxTextSize="25sp"
+                        android:autoSizeStepGranularity="1sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:gravity="center"
+                        android:text="Total Correct&#10;Answers"
+                        android:textSize="12sp"
+                        android:textColor="#4C6252" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/trend_card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/card"
+                android:padding="14dp"
+                android:layout_marginTop="18dp">
+                <TextView
+                    android:id="@+id/trend_heading"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Score Trend"
+                    android:textColor="#183B29"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="14dp"
+                    android:baselineAligned="false">
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Number of questions"
+                            android:textColor="#4C6252"
+                            android:textSize="11sp" />
+
+                        <TextView
+                            android:id="@+id/trend_question_filter"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:minHeight="52dp"
+                            android:layout_marginTop="5dp"
+                            android:padding="9dp"
+                            android:gravity="center_vertical"
+                            android:background="@drawable/trend_filter"
+                            android:text="All Questions ▾"
+                            android:textColor="#183B29"
+                            android:textSize="13sp"
+                            android:textStyle="bold"
+                            android:clickable="true"
+                            android:focusable="true" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginStart="8dp">
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Category"
+                            android:textColor="#4C6252"
+                            android:textSize="11sp" />
+
+                        <TextView
+                            android:id="@+id/trend_category_filter"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:minHeight="52dp"
+                            android:layout_marginTop="5dp"
+                            android:padding="9dp"
+                            android:gravity="center_vertical"
+                            android:background="@drawable/trend_filter"
+                            android:text="All Categories ▾"
+                            android:textColor="#183B29"
+                            android:textSize="13sp"
+                            android:textStyle="bold"
+                            android:clickable="true"
+                            android:focusable="true" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <com.example.aralquest.ScoreTrend
+                    android:id="@+id/score_trend"
+                    android:layout_width="match_parent"
+                    android:layout_height="224dp"
+                    android:layout_marginTop="16dp" />
+
+                <TextView
+                    android:id="@+id/trend_empty"
+                    android:layout_width="match_parent"
+                    android:layout_height="148dp"
+                    android:gravity="center"
+                    android:padding="14dp"
+                    android:layout_marginTop="12dp"
+                    android:text="No quiz attempts found."
+                    android:textColor="#4C6252"
+                    android:textSize="14sp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/recent_perf"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Recent Scores"
+                android:textColor="#183B29"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="18dp"
+                android:layout_marginBottom="10dp" />
+
+            <LinearLayout
+                android:id="@+id/trend_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </LinearLayout>
+    </ScrollView>
+
+    <include
+        layout="@layout/nav_bar" />
+</LinearLayout>

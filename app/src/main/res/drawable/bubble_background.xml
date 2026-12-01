@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android" android:paddingMode="stack">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#EDF8E9" />
+        </shape>
+    </item>
+    <item android:width="176dp" android:height="176dp" android:gravity="top|right" android:top="67dp" android:right="0dp">
+        <shape android:shape="oval">
+            <solid android:color="#48A1D99B" />
+            <stroke android:width="1dp" android:color="#408DC98A" />
+        </shape>
+    </item>
+    <item android:width="91dp" android:height="91dp" android:gravity="top|right" android:top="171dp" android:right="17dp">
+        <shape android:shape="oval">
+            <solid android:color="#38C7E9C0" />
+            <stroke android:width="1dp" android:color="#508DC98A" />
+        </shape>
+    </item>
+    <item android:width="30dp" android:height="30dp" android:gravity="top|right" android:top="84dp" android:right="142dp">
+        <shape android:shape="oval">
+            <solid android:color="#34C7E9C0" />
+            <stroke android:width="1dp" android:color="#70A1D99B" />
+        </shape>
+    </item>
+    <item android:width="206dp" android:height="206dp" android:gravity="bottom|left" android:bottom="71dp" android:left="0dp">
+        <shape android:shape="oval">
+            <solid android:color="#39A1D99B" />
+            <stroke android:width="1dp" android:color="#368DC98A" />
+        </shape>
+    </item>
+    <item android:width="99dp" android:height="99dp" android:gravity="bottom|left" android:bottom="152dp" android:left="39dp">
+        <shape android:shape="oval">
+            <solid android:color="#42C7E9C0" />
+            <stroke android:width="1dp" android:color="#409BD497" />
+        </shape>
+    </item>
+    <item android:width="22dp" android:height="22dp" android:gravity="bottom|left" android:bottom="40dp" android:left="122dp">
+        <shape android:shape="oval">
+            <solid android:color="#4CA1D99B" />
+        </shape>
+    </item>
+</layer-list>

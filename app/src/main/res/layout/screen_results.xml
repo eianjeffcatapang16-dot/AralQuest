@@ -1,0 +1,232 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bubble_background">
+    <LinearLayout
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#163F2B"
+        android:paddingHorizontal="12dp">
+        <TextView
+            android:id="@+id/back"
+            android:layout_width="44dp"
+            android:layout_height="match_parent"
+            android:text="‹"
+            android:textColor="#FFFFFF"
+            android:textSize="34sp"
+            android:gravity="center"
+            android:contentDescription="Go back"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="AralQuest"
+            android:textColor="#FFFFFF"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <Space
+            android:layout_width="44dp"
+            android:layout_height="1dp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:clipToPadding="false">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp">
+            <ImageView
+                android:id="@+id/trophy"
+                android:layout_width="105dp"
+                android:layout_height="105dp"
+                android:src="@drawable/ill_trophy"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter"
+                android:layout_gravity="center"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:id="@+id/result_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Great Job!"
+                android:textColor="#183B29"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:id="@+id/result_subtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="You completed the quiz!"
+                android:textColor="#4C6252"
+                android:textSize="15sp"
+                android:gravity="center"
+                android:layout_marginTop="8dp" />
+
+            <LinearLayout
+                android:id="@+id/score_card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/panel"
+                android:padding="16dp"
+                android:layout_marginTop="12dp">
+                <TextView
+                    android:id="@+id/score_label"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Your Score"
+                    android:textSize="14sp"
+                    android:textColor="#163F2B"
+                    android:gravity="center"
+                    android:layout_marginTop="4dp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/score"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="0/10"
+                    android:textSize="42sp"
+                    android:textColor="#163F2B"
+                    android:gravity="center"
+                    android:layout_marginTop="4dp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/result_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:gravity="center"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="7dp"
+                    android:layout_marginTop="6dp"
+                    android:textColor="#183B29"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:text="Passed" />
+
+                <TextView
+                    android:id="@+id/passing_score"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:textColor="#4C6252"
+                    android:textSize="13sp"
+                    android:layout_marginTop="6dp"
+                    android:text="" />
+
+                <TextView
+                    android:id="@+id/result_category"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="13sp"
+                    android:textColor="#4C6252"
+                    android:gravity="center"
+                    android:layout_marginTop="4dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/summary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/card"
+                android:padding="16dp"
+                android:layout_marginTop="12dp">
+                <TextView
+                    android:id="@+id/summary_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Performance Summary"
+                    android:textColor="#183B29"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="10dp" />
+
+                <TextView
+                    android:id="@+id/summary_data"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textColor="#183B29"
+                    android:textSize="16sp"
+                    android:layout_marginTop="8dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="18dp"
+        android:paddingBottom="14dp"
+        android:paddingTop="4dp"
+        android:background="#EDF8E9">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/details"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="View Answers"
+                android:textColor="#163F2B"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:minHeight="52dp"
+                android:gravity="center"
+                android:background="@drawable/secondary"
+                android:layout_marginTop="10dp"
+                android:padding="12dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_weight="1"
+                android:layout_marginHorizontal="4dp" />
+
+            <TextView
+                android:id="@+id/home"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Back to Home"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:minHeight="52dp"
+                android:gravity="center"
+                android:background="@drawable/primary"
+                android:layout_marginTop="10dp"
+                android:padding="12dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_weight="1"
+                android:layout_marginHorizontal="4dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
